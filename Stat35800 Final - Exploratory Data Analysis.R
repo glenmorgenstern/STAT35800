@@ -11,7 +11,6 @@ data <- readRDS("chicago_rodents_2022_2026.rds")
 # 2 - Preliminary Data Inspection
 dim(data);names(data);str(data)
 head(data)
-View(data)
 range(data$CREATED_DATE_PARSED, na.rm = TRUE)
 sum(duplicated(data$SR_NUMBER))
 
